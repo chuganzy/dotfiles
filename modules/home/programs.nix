@@ -10,12 +10,6 @@
       enable = true;
     };
 
-    codex = {
-      enable = true;
-      package = null;
-      context = ./agent/context.md;
-    };
-
     fish = {
       enable = true;
       shellAbbrs = {
