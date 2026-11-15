@@ -29,6 +29,7 @@
       "karabiner-elements"
       "logi-options+"
       "sf-symbols"
+      "t3-code"
       "visual-studio-code"
       "xcodes-app"
     ];
