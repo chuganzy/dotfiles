@@ -47,7 +47,7 @@ in
         wvous-br-corner = 1;
         persistent-apps = [
           "/Applications/Google Chrome.app"
-          "/Applications/T3 Code (Beta).app"
+          "/Applications/Antigravity.app"
           "/Applications/Ghostty.app"
           "/Applications/Visual Studio Code.app"
         ];
