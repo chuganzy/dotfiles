@@ -48,7 +48,7 @@ in
         persistent-apps = [
           "/Applications/Google Chrome.app"
           "/Applications/Antigravity.app"
-          "/Applications/Ghostty.app"
+          "/Applications/Rex.app"
           "/Applications/Visual Studio Code.app"
         ];
         persistent-others = [
