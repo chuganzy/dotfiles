@@ -14,6 +14,7 @@
     casks = [
       "blender"
       "discord"
+      "steam"
     ];
   };
 }
