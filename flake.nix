@@ -20,11 +20,6 @@
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    gitalias-src = {
-      url = "github:GitAlias/gitalias";
-      flake = false;
-    };
   };
 
   outputs =

@@ -37,22 +37,6 @@
         "type": "github"
       }
     },
-    "gitalias-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1779571823,
-        "narHash": "sha256-WVqK/qLUu+LlQ6Fehtnz4s5ttmPJm3ce3pN14n3dkoU=",
-        "owner": "GitAlias",
-        "repo": "gitalias",
-        "rev": "1e46c48e5ca019d60112c5b8449d4feceb305b55",
-        "type": "github"
-      },
-      "original": {
-        "owner": "GitAlias",
-        "repo": "gitalias",
-        "type": "github"
-      }
-    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -145,7 +129,6 @@
       "inputs": {
         "_1password-shell-plugins": "_1password-shell-plugins",
         "flake-parts": "flake-parts",
-        "gitalias-src": "gitalias-src",
         "home-manager": "home-manager",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs_2",
