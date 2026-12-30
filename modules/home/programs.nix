@@ -4,6 +4,10 @@
 
 {
   programs = {
+    antigravity-cli = {
+      enable = true;
+    };
+
     bat = {
       enable = true;
     };
